@@ -1,2 +1,2 @@
-# data-engineering-journey
-To learn everything about data engineering
+# DevOps-journey
+To learn everything about DevOps
